@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>تسجيل الدخول</title>
+
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Cairo',sans-serif;
+    }
+
+    body{
+
+      background:#020617;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      min-height:100vh;
+    }
+
+    .login-box{
+
+      width:400px;
+
+      background:rgba(255,255,255,0.05);
+
+      border:1px solid rgba(255,255,255,0.08);
+
+      padding:40px;
+
+      border-radius:25px;
+    }
+
+    .login-box h1{
+
+      color:white;
+
+      text-align:center;
+
+      margin-bottom:30px;
+    }
+
+    .login-form{
+
+      display:flex;
+      flex-direction:column;
+
+      gap:20px;
+    }
+
+    .login-form input{
+
+      padding:15px;
+
+      border:none;
+
+      border-radius:12px;
+
+      background:#0f172a;
+
+      color:white;
+
+      outline:none;
+    }
+
+    .login-form button{
+
+      padding:15px;
+
+      border:none;
+
+      border-radius:12px;
+
+      background:linear-gradient(to right,#38bdf8,#8b5cf6);
+
+      color:white;
+
+      cursor:pointer;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="login-box">
+
+    <h1>تسجيل الدخول</h1>
+
+    <form class="login-form">
+
+      <input type="email" placeholder="البريد الإلكتروني">
+
+      <input type="password" placeholder="كلمة المرور">
+
+      <button>
+        دخول
+      </button>
+
+    </form>
+
+  </div>
+
+</body>
+
+</html>

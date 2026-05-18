@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>العروض</title>
+
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Cairo',sans-serif;
+    }
+
+    body{
+
+      background:#020617;
+
+      color:white;
+
+      padding:40px;
+    }
+
+    .title{
+
+      text-align:center;
+
+      margin-bottom:60px;
+    }
+
+    .title h1{
+
+      font-size:50px;
+
+      margin-bottom:15px;
+    }
+
+    .title p{
+
+      color:#94a3b8;
+
+      font-size:18px;
+    }
+
+    .offers-grid{
+
+      display:grid;
+
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+      gap:30px;
+    }
+
+    .offer-card{
+
+      background:linear-gradient(135deg,#38bdf8,#8b5cf6);
+
+      border-radius:25px;
+
+      padding:40px;
+
+      transition:0.3s;
+
+      box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .offer-card:hover{
+
+      transform:translateY(-10px);
+    }
+
+    .offer-card h2{
+
+      font-size:35px;
+
+      margin-bottom:20px;
+    }
+
+    .offer-card p{
+
+      line-height:1.8;
+
+      margin-bottom:25px;
+
+      font-size:17px;
+    }
+
+    .offer-card button{
+
+      padding:14px 25px;
+
+      border:none;
+
+      border-radius:14px;
+
+      background:white;
+
+      color:#020617;
+
+      font-size:16px;
+
+      font-weight:bold;
+
+      cursor:pointer;
+
+      transition:0.3s;
+    }
+
+    .offer-card button:hover{
+
+      transform:scale(1.05);
+    }
+
+    @media(max-width:768px){
+
+      body{
+
+        padding:20px;
+      }
+
+      .title h1{
+
+        font-size:38px;
+      }
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="title">
+
+    <h1>العروض والتخفيضات</h1>
+
+    <p>
+      أفضل العروض الحصرية على أحدث الأجهزة الإلكترونية
+    </p>
+
+  </div>
+
+  <div class="offers-grid">
+
+    <!-- عرض 1 -->
+
+    <div class="offer-card">
+
+      <h2>خصم 30%</h2>
+
+      <p>
+        احصل على خصم كبير على جميع الهواتف الذكية
+        لفترة محدودة فقط.
+      </p>
+
+      <button>
+        استكشف العرض
+      </button>
+
+    </div>
+
+    <!-- عرض 2 -->
+
+    <div class="offer-card">
+
+      <h2>عرض اللابتوبات</h2>
+
+      <p>
+        تخفيضات قوية على أجهزة اللابتوب
+        المخصصة للألعاب والعمل والدراسة.
+      </p>
+
+      <button>
+        استكشف العرض
+      </button>
+
+    </div>
+
+    <!-- عرض 3 -->
+
+    <div class="offer-card">
+
+      <h2>سماعات مجانية</h2>
+
+      <p>
+        عند شراء أي هاتف جديد ستحصل
+        على سماعات احترافية مجانية.
+      </p>
+
+      <button>
+        استكشف العرض
+      </button>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>

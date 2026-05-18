@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>المنتجات</title>
+
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Cairo',sans-serif;
+    }
+
+    body{
+      background:#020617;
+      color:white;
+      padding:40px;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .title h1{
+      font-size:45px;
+      margin-bottom:10px;
+    }
+
+    .title p{
+      color:#94a3b8;
+    }
+
+    .products-grid{
+
+      display:grid;
+
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+      gap:25px;
+    }
+
+    .product-card{
+
+      background:rgba(255,255,255,0.05);
+
+      border:1px solid rgba(255,255,255,0.08);
+
+      border-radius:20px;
+
+      overflow:hidden;
+
+      transition:0.3s;
+    }
+
+    .product-card:hover{
+
+      transform:translateY(-8px);
+
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .product-card img{
+
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .product-card h3{
+
+      padding:20px 20px 10px;
+
+      font-size:24px;
+    }
+
+    .product-card span{
+
+      display:block;
+
+      color:#38bdf8;
+
+      padding:0 20px 20px;
+
+      font-size:20px;
+    }
+
+    .product-card button{
+
+      width:calc(100% - 40px);
+
+      margin:0 20px 20px;
+
+      padding:14px;
+
+      border:none;
+
+      border-radius:12px;
+
+      background:linear-gradient(to right,#38bdf8,#8b5cf6);
+
+      color:white;
+
+      cursor:pointer;
+
+      transition:0.3s;
+    }
+
+    .product-card button:hover{
+
+      opacity:0.9;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="title">
+
+    <h1>منتجاتنا</h1>
+
+    <p>أفضل الأجهزة والإكسسوارات الإلكترونية</p>
+
+  </div>
+
+  <div class="products-grid">
+
+    <div class="product-card">
+
+      <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+
+      <h3>iPhone 15</h3>
+
+      <span>999$</span>
+
+      <button>شراء الآن</button>
+
+    </div>
+
+    <div class="product-card">
+
+      <img src="img/Untitled.jpg">
+
+      <h3>Laptop Pro</h3>
+
+      <span>1200$</span>
+
+      <button>شراء الآن</button>
+
+    </div>
+
+    <div class="product-card">
+
+      <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b">
+
+      <h3>Smart Watch</h3>
+
+      <span>299$</span>
+
+      <button>شراء الآن</button>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>
